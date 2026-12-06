@@ -1,0 +1,22 @@
+{
+  "fields": [
+    {"resource": "Dwelling", "field": "RoomCount", "kind": "integer", "synonyms": ["NumRooms", "RoomTotal"]},
+    {"resource": "Dwelling", "field": "AskingAmount", "kind": "decimal", "precision": 14, "scale": 2},
+    {"resource": "Dwelling", "field": "Summary", "kind": "string", "maxLength": 255},
+    {"resource": "Dwelling", "field": "ListedAt", "kind": "timestamp"},
+    {"resource": "Dwelling", "field": "BuiltOn", "kind": "date"},
+    {"resource": "Dwelling", "field": "HasPool", "kind": "boolean"},
+    {"resource": "Dwelling", "field": "SaleState", "kind": "enum-single"},
+    {"resource": "Dwelling", "field": "Features", "kind": "enum-multi"}
+  ],
+  "lookups": [
+    {"lookupName": "SaleStates", "lookupValue": "Active"},
+    {"lookupName": "SaleStates", "lookupValue": "Canceled"},
+    {"lookupName": "SaleStates", "lookupValue": "Held"},
+    {"lookupName": "SaleStates", "lookupValue": "Sold"},
+    {"lookupName": "FeatureList", "lookupValue": "Garage"},
+    {"lookupName": "FeatureList", "lookupValue": "Carport"},
+    {"lookupName": "FeatureList", "lookupValue": "Built-in Gas Oven"},
+    {"lookupName": "FeatureList", "lookupValue": "Gas Range"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "fields": [
+    {"resource": "Dwelling", "field": "RoomCount", "type": "Edm.String", "maxLength": 10},
+    {"resource": "Dwelling", "field": "AskingAmount", "type": "Edm.Decimal", "precision": 10, "scale": 2},
+    {"resource": "Dwelling", "field": "Summary", "type": "Edm.String", "maxLength": 100},
+    {"resource": "Dwelling", "field": "ListedAt", "type": "Edm.DateTimeOffset", "precision": 3},
+    {"resource": "Dwelling", "field": "HasPool", "type": "Edm.Int16", "scale": 0},
+    {"resource": "Dwelling", "field": "SaleState", "type": "Edm.String"},
+    {"resource": "Dwelling", "field": "Features", "type": "Edm.String", "lookupName": "FeatureLists"},
+    {"resource": "Dwelling", "field": "NumRooms", "type": "Edm.Int32"},
+    {"resource": "Dwelling", "field": "Built_On", "type": "Edm.Date"},
+    {"resource": "Dwelling", "field": "SaleStateCode", "type": "Edm.String", "lookupName": "SaleStates"},
+    {"resource": "Dwelling", "field": "AgentNote", "type": "Edm.String"},
+    {"resource": "Annex", "field": "Pool Count", "type": "Edm.Int32"}
+  ],
+  "lookups": [
+    {"lookupKey": "k1", "lookupName": "SaleStates", "lookupValue": "Active", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k2", "lookupName": "SaleStates", "lookupValue": "Cancelled", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k3", "lookupName": "SaleStates", "lookupValue": "Hold", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k4", "lookupName": "SaleStates", "lookupValue": "Sold", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k5", "lookupName": "FeatureList", "lookupValue": "Garage", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k6", "lookupName": "FeatureList", "lookupValue": "Carport-One Car", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k7", "lookupName": "FeatureList", "lookupValue": "Built In Gas Oven", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k8", "lookupName": "FeatureList", "lookupValue": "Gas Stove", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k9", "lookupName": "FeatureList", "lookupValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k10", "lookupName": "FeatureList", "lookupValue": "Attic"}
+  ]
+}

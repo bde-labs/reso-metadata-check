@@ -1,0 +1,6 @@
+{
+  "fields": [
+    {"resource": "Dwelling", "field": "RoomCount", "kind": "whole-number"}
+  ],
+  "lookups": []
+}

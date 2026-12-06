@@ -1,0 +1,23 @@
+{
+  "fields": [
+    {"resource": "Dwelling", "field": "RoomCount", "type": "Edm.Int16"},
+    {"resource": "Dwelling", "field": "AskingAmount", "type": "Edm.Decimal", "precision": 14, "scale": 2},
+    {"resource": "Dwelling", "field": "Summary", "type": "Edm.String", "maxLength": 255},
+    {"resource": "Dwelling", "field": "ListedAt", "type": "Edm.DateTimeOffset"},
+    {"resource": "Dwelling", "field": "BuiltOn", "type": "Edm.Date"},
+    {"resource": "Dwelling", "field": "HasPool", "type": "Edm.Boolean"},
+    {"resource": "Dwelling", "field": "SaleState", "type": "Edm.String", "lookupName": "SaleStates"},
+    {"resource": "Dwelling", "field": "Features", "type": "Collection(Edm.String)", "lookupName": "FeatureList"},
+    {"resource": "Dwelling", "field": "AgentNote", "type": "Edm.String", "maxLength": 20}
+  ],
+  "lookups": [
+    {"lookupKey": "k1", "lookupName": "SaleStates", "lookupValue": "Active", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k2", "lookupName": "SaleStates", "lookupValue": "Canceled", "standardLookupValue": "Canceled", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k3", "lookupName": "SaleStates", "lookupValue": "Held", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k4", "lookupName": "SaleStates", "lookupValue": "Sold", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k5", "lookupName": "FeatureList", "lookupValue": "Garage", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k6", "lookupName": "FeatureList", "lookupValue": "Carport", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k7", "lookupName": "FeatureList", "lookupValue": "Built-in Gas Oven", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"},
+    {"lookupKey": "k8", "lookupName": "FeatureList", "lookupValue": "Gas Range", "standardLookupValue": "", "legacyODataValue": "", "modificationTimestamp": "2026-01-05T10:00:00Z"}
+  ]
+}

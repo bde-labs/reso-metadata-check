@@ -1,0 +1,7 @@
+{
+  "resource": "Dwelling",
+  "value": [
+    {"RoomCount": 40000, "ListedAt": "2026-03-04 09:30:00", "BuiltOn": "2026-03-04T00:00:00Z", "SaleState": "Gone", "Features": ["Garage", "Moat"], "Colour": "red", "AgentNote": "xxxxxxxxxxxxxxxxxxxxx"},
+    {"RoomCount": -32769, "ListedAt": "2026-13-04T09:30:00Z", "BuiltOn": "2026-02-30", "SaleState": 7, "Features": "Garage"}
+  ]
+}
