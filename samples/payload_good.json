@@ -1,0 +1,7 @@
+{
+  "resource": "Dwelling",
+  "value": [
+    {"RoomCount": 5, "AskingAmount": 250000.5, "Summary": "Made up text", "ListedAt": "2026-03-04T09:30:00Z", "BuiltOn": "1999-12-31", "HasPool": true, "SaleState": "Active", "Features": ["Garage", "Carport"]},
+    {"RoomCount": 32767, "ListedAt": "2026-03-04T09:30:00.250-06:00", "BuiltOn": "2000-02-29", "SaleState": "Held", "Features": []}
+  ]
+}

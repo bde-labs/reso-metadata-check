@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reso-metadata-check"
+version = "0.1.0"
+description = "Check invented RESO-style MLS metadata reports and listing payloads for type, lookup, name-variation and payload errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["real-estate", "mls", "reso", "odata", "metadata", "data-quality", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Database",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+reso-metadata-check = "reso_metadata_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/reso-metadata-check"
+Repository = "https://github.com/bde-labs/reso-metadata-check"
+Issues = "https://github.com/bde-labs/reso-metadata-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["reso_metadata_check*"]
